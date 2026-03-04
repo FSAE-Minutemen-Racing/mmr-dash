@@ -15,17 +15,17 @@ extern void ui_Screen1_screen_init(void);
 extern void ui_Screen1_screen_destroy(void);
 extern lv_obj_t * ui_Screen1;
 extern lv_obj_t * ui_Grid;
-extern lv_obj_t * ui_Label1;
-extern lv_obj_t * ui_Label2;
-extern lv_obj_t * ui_Label3;
-extern lv_obj_t * ui_Spinner1;
-extern lv_obj_t * ui_Label4;
-extern lv_obj_t * ui_Spinner2;
-extern lv_obj_t * ui_Label5;
-extern lv_obj_t * ui_Spinner3;
-extern lv_obj_t * ui_Label6;
-extern lv_obj_t * ui_Image1;
-extern lv_obj_t * ui_Button2;
+extern lv_obj_t * ui_speed;
+extern lv_obj_t * ui_rpm;
+extern lv_obj_t * ui_gear;
+extern lv_obj_t * ui_AFRG;
+extern lv_obj_t * ui_AFRL;
+extern lv_obj_t * ui_TPSG;
+extern lv_obj_t * ui_TPSL;
+extern lv_obj_t * ui_MAPG;
+extern lv_obj_t * ui_MAPL;
+extern lv_obj_t * ui_logo;
+extern lv_obj_t * ui_RXstatus;
 extern lv_obj_t * ui_Label7;
 // CUSTOM VARIABLES
 
