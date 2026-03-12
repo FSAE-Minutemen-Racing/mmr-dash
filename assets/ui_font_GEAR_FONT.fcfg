@@ -1,0 +1,17 @@
+{
+  "codename": "GEAR_FONT",
+  "ttf_path": "/assets/Audiowide-Regular.ttf",
+  "bin_path": "/assets/ui_font_GEAR_FONT.bin",
+  "c_path": "/assets/ui_font_GEAR_FONT.c",
+  "cfg_path": "/assets/ui_font_GEAR_FONT.fcfg",
+  "size": 250,
+  "bpp": 4,
+  "letters": 0,
+  "ranges": [
+    "0x4e-0x4e",
+    " 0x31-0x36"
+  ],
+  "symbols": "",
+  "customparams": "--no-compress --no-prefilter",
+  "uploaded": false
+}

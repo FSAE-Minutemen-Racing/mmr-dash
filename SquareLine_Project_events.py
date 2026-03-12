@@ -1,12 +1,16 @@
 
-def gearshiftdown(event_struct):
+def beginLoggin(event_struct):
     return
 
 
-def gearshiftup(event_struct):
+def beginLogging(event_struct):
     return
 
 
-def ToggleData(event_struct):
+def stopLogging(event_struct):
+    return
+
+
+def startLogging(event_struct):
     return
 
